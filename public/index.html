@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NEON DROP</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="scanlines" aria-hidden="true"></div>
+    <main class="arcade">
+      <header>
+        <h1 class="logo" data-text="NEON DROP">NEON DROP</h1>
+        <p class="tagline">// grid.protocol v2.077</p>
+      </header>
+
+      <div class="layout">
+        <aside class="panel stats" aria-label="Statistics">
+          <section>
+            <h2>Score</h2>
+            <output id="score">0</output>
+          </section>
+          <section>
+            <h2>Lines</h2>
+            <output id="lines">0</output>
+          </section>
+          <section>
+            <h2>Level</h2>
+            <output id="level">1</output>
+          </section>
+          <section>
+            <h2>High score</h2>
+            <output id="best">0</output>
+          </section>
+        </aside>
+
+        <div class="well">
+          <canvas id="board" width="300" height="600" aria-label="Game board"></canvas>
+          <div id="overlay" class="overlay">
+            <p id="overlay-title" class="overlay-title">NEON DROP</p>
+            <p id="overlay-text" class="overlay-text">Press any key to jack in</p>
+          </div>
+        </div>
+
+        <aside class="panel side" aria-label="Next pieces and controls">
+          <section>
+            <h2>Next</h2>
+            <canvas id="next" width="120" height="300" aria-label="Next pieces"></canvas>
+          </section>
+          <section class="controls">
+            <h2>Controls</h2>
+            <dl>
+              <dt>← →</dt><dd>Move</dd>
+              <dt>↓</dt><dd>Soft drop</dd>
+              <dt>Enter / ↑</dt><dd>Rotate</dd>
+              <dt>Shift</dt><dd>Hard drop</dd>
+              <dt>P</dt><dd>Pause</dd>
+              <dt>M</dt><dd>Mute</dd>
+            </dl>
+          </section>
+          <button id="mute" type="button" class="mute">Sound: on</button>
+        </aside>
+      </div>
+    </main>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

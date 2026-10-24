@@ -25,10 +25,8 @@ const SOUNDS = {
 };
 
 export class SoundBoard {
-  constructor() {
-    this.context = null;
-    this.muted = false;
-  }
+  context = null;
+  muted = false;
 
   /** Browsers only allow audio after a user gesture, so create the context lazily. */
   ensureContext() {
