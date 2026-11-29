@@ -9,7 +9,7 @@ See [IDEA.md](IDEA.md).
 - Keep the project runnable with a single command and document it in README.md.
 - Never commit secrets. If the app needs a key, read it from an environment
   variable and document "needs key X in variable Y" in README.md.
-- Code quality is checked by SonarQube Cloud (project `SonarCloud-Demos_innovation-neon-drop`) with
+- Code quality is checked by SonarQube Cloud (project `AI-Accelerator-Exchange_innovation-neon-drop`) with
   the InnoSpaces Quality Gate on the whole codebase. A change is done only when
   `innovation-gate` reports `Quality gate: PASSED`: fix every failed condition
   (duplicated code, security hotspots, ratings, dependency risks), not only
